@@ -1,0 +1,22 @@
+// Configuración de la aplicación (PLANTILLA)
+//
+// Copia este archivo como app_config.h y rellena tus datos:
+//     copy web_camara\main\app_config.h.example web_camara\main\app_config.h
+//
+// app_config.h está en .gitignore: puede llevar la clave del WiFi.
+//
+// Modo STA (red de casa): rellena SSID y contraseña.
+//   Si APP_WIFI_SSID queda vacío, el equipo arranca en modo AP.
+//
+// Modo AP (red propia): el móvil se conecta a APP_AP_SSID y abre
+//   http://192.168.4.1
+
+#pragma once
+
+#define APP_WIFI_SSID      ""                 // tu red de casa (2.4 GHz)
+#define APP_WIFI_PASSWORD  ""                 // tu contraseña
+
+#define APP_AP_SSID        "ESP32-CAM"
+#define APP_AP_PASSWORD    "TU_CLAVE_8+"      // mínimo 8 caracteres
+
+#define APP_HTTP_PORT      80

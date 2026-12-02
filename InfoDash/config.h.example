@@ -1,0 +1,41 @@
+#pragma once
+
+// ============================================================================
+//  InfoDash - configuracion (PLANTILLA)
+//
+//  Copia este archivo como config.h y rellena tus datos:
+//      copy InfoDash\config.h.example InfoDash\config.h
+//
+//  config.h esta en .gitignore: lleva la clave del WiFi y no se versiona.
+// ============================================================================
+
+// --- WiFi (2.4 GHz) --------------------------------------------------------
+#define WIFI_SSID  "TU_RED_2_4GHZ"
+#define WIFI_PASS  "TU_CLAVE"
+
+// --- Ubicacion (Bogota por defecto) ---------------------------------------
+#define LATITUD   "4.711"
+#define LONGITUD  "-74.072"
+#define ZONA      "America%2FBogota"
+#define OFFSET_UTC (-5 * 3600)   // Bogota: UTC-5, sin horario de verano
+
+// --- Intervalos ------------------------------------------------------------
+#define MS_CLIMA      (10UL * 60UL * 1000UL)   // 10 min
+#define MS_ECONOMIA   (15UL * 60UL * 1000UL)   // 15 min
+#define MS_NOTICIAS   (30UL * 60UL * 1000UL)   // 30 min
+
+#define MS_POR_NOTICIA  (14UL * 1000UL)        // cada titular en pantalla
+#define MS_POR_PAGINA_ECON (11UL * 1000UL)     // cada pagina de economia
+#define MS_EN_CLIMA     (15UL * 1000UL)        // rotacion entre temas
+#define MS_EN_ECONOMIA  (2UL * MS_POR_PAGINA_ECON)
+#define MS_EN_NOTICIAS  (5UL * MS_POR_NOTICIA) // los 5 titulares completos
+
+// --- Colores (RGB565) ------------------------------------------------------
+#define C_FONDO      0x0000
+#define C_TITULO     0x07FF   // cian
+#define C_TEXTO      0xFFFF   // blanco
+#define C_ETIQUETA   0x8410   // gris
+#define C_VALOR      0xFFE0   // amarillo
+#define C_OK         0x07E0   // verde
+#define C_ALERTA     0xF800   // rojo
+#define C_LINEA      0x2104   // gris oscuro

@@ -1,0 +1,86 @@
+# ============================================================================
+#  Laboratorio ESP32-S3 — lo que NO debe subirse a Git
+#  Un solo archivo para todos los proyectos de la raíz.
+#  Los archivos .example SÍ se versionan: son plantillas sin datos reales.
+# ============================================================================
+
+# --- Credenciales -----------------------------------------------------------
+# secrets.h aparece en Camara_WebServer, esp32s3-monitor y ChatBot_ESP.
+# La plantilla secrets.h.example no coincide con este patrón.
+secrets.h
+secrets_*.h
+*.secret.h
+
+# Config con WiFi/claves dentro del código. Se versiona el .example y se copia
+# a mano; ver README > Convenciones.
+/InfoDash/config.h
+/web_camara/main/app_config.h
+
+.env
+.env.*
+*.env
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# --- Modelos descargables ---------------------------------------------------
+# Modelo de Vosk de ESP_Ollama (~57 MB) y cualquier .zip de descarga.
+models/
+*.zip
+
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- Arduino / compilación --------------------------------------------------
+# build/ cubre el directorio de arduino-cli de cada sketch y el de ESP-IDF.
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.eep
+*.lst
+*.o
+*.a
+*.d
+*.su
+
+# --- ESP-IDF ----------------------------------------------------------------
+managed_components/
+sdkconfig.old
+# sdkconfig se conserva a propósito: fija la configuración verificada de web_camara.
+
+# --- IDE y editores ---------------------------------------------------------
+.theia/
+.arduino/
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+
+# --- Sistema operativo ------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+._*
+*.lnk
+
+# --- Registros, capturas y copias -------------------------------------------
+*.log
+*.wav
+*.pcm
+*.tmp
+*.bak

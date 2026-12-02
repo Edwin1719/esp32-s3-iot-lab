@@ -1,0 +1,43 @@
+# ===== Credenciales y datos sensibles =====
+secrets.h
+*.env
+.env
+
+# ===== Salidas de compilación (Arduino IDE / arduino-cli) =====
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.eep
+*.lst
+*.o
+*.a
+
+# ===== Arduino IDE 2.x =====
+.theia/
+.arduino/
+sketches/
+
+# ===== PlatformIO (si migras el proyecto) =====
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ===== Editores =====
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.code-workspace
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ===== Temporales y logs =====
+*.log
+*.tmp
+*.swp
+*~

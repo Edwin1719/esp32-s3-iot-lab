@@ -1,0 +1,65 @@
+# --------------------------------------------------------------------------
+#  ESP_Ollama — archivos que NO deben subirse a un repositorio
+# --------------------------------------------------------------------------
+
+# --- Secretos: nunca al repo ----------------------------------------------
+# secrets.h lleva la clave del WiFi y la IP del PC. Se versiona la plantilla
+# (secrets.h.example), no el archivo real.
+secrets.h
+*.secret.h
+secrets_*.h
+
+# Variables de entorno / credenciales
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+
+# --- Modelo de Vosk (~57 MB) ----------------------------------------------
+# Se descarga aparte; ver README > Palabra de activación.
+pc_server/models/
+*.zip
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Arduino / compilación ------------------------------------------------
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.d
+*.o
+
+# --- Registros y volcados -------------------------------------------------
+*.log
+*.wav
+*.pcm
+
+# --- Sistema operativo y editores -----------------------------------------
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+._*
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+
+# --- Copias locales -------------------------------------------------------
+*.bak
+*.old
+*~$*
