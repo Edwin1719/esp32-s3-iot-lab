@@ -8,7 +8,7 @@ Espacio de trabajo para aprender IoT con la placa de desarrollo **ESP32-S3**. Ca
 de la placa y le va agregando los periféricos que necesite (pantalla ST7789, códec ES8311/ES7210,
 cámara OV2640, sensores) para construir distintos tipos de aplicaciones.
 
-![Interfaz de Atlas: reactor central, barras de frecuencia y panel de actividad](https://grabcad.com/screenshots/pics/706acda390286c49d315711e807a6a61/card.jpg)
+![](https://grabcad.com/screenshots/pics/706acda390286c49d315711e807a6a61/card.jpg)
 
 ---
 
