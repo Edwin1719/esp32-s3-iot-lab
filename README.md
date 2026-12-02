@@ -8,6 +8,8 @@ Espacio de trabajo para aprender IoT con la placa de desarrollo **ESP32-S3**. Ca
 de la placa y le va agregando los periféricos que necesite (pantalla ST7789, códec ES8311/ES7210,
 cámara OV2640, sensores) para construir distintos tipos de aplicaciones.
 
+![](https://grabcad.com/screenshots/pics/e6f271073ee5dbfe7bbb470140c9050b/large.png)
+
 ---
 
 ## Qué es este repositorio
